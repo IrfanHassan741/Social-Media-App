@@ -171,9 +171,9 @@ function getInform() {
 
     alert("Your post has been published successfully!");
 
-    // title.value = "";
-    // desc.value = "";
-    // privcy.value = "Private";
+    title.value = "";
+    desc.value = "";
+    privcy.value = "Private";
 
     postShow();
 
