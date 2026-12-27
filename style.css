@@ -1,0 +1,106 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    background-color: #e8f3fc;
+    font-family: Arial, sans-serif;
+}
+
+/* Signup Wrapper */
+.signup-wrapper {
+    width: 100%;
+    max-width: 465px;
+}
+
+/* Signup Card */
+.signup-card {
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 30px 24px !important;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Heading */
+.signup-card h2 {
+    font-size: 29px;
+    color: #292d30;
+    margin-bottom: 30px !important;
+}
+
+/* Input Fields */
+.form-control {
+    height: 45px;
+    font-size: 16px;
+    border: 1px solid #dedede;
+    border-radius: 5px;
+    padding: 10px 12px;
+}
+
+/* Input Focus */
+.form-control:focus {
+    border-color: #38bd7a;
+    box-shadow: 0 0 5px rgba(56, 189, 122, 0.2);
+}
+
+/* Signup Button */
+.signup-btn {
+    background-color: #35bd78;
+    color: white;
+    height: 42px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Button Hover */
+.signup-btn:hover {
+    background-color: #29a968;
+    color: white;
+}
+
+/* Terms Text */
+.terms-text {
+    font-size: 14px;
+    color: #808080;
+    line-height: 20px;
+}
+
+/* Links */
+.terms-text a,
+.login-text a {
+    color: #777777;
+    text-decoration: underline;
+}
+
+/* Login Text */
+.login-text {
+    color: #858585;
+    font-size: 16px;
+}
+
+.login-text a {
+    color: #3988b9;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+
+    .signup-wrapper {
+        max-width: 100%;
+    }
+
+    .signup-card {
+        padding: 25px 18px !important;
+    }
+
+    .signup-card h2 {
+        font-size: 25px;
+    }
+
+}

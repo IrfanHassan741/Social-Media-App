@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Account</title>
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <!-- Bootstrap Icons (for eye-slash / eye toggle) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+  <link rel="shortcut icon" href="./images/Login.png" type="image/x-icon">
+
+  <style>
+    :root {
+      --bg-outer: #09070d;
+      --bg-card: #1a1822;
+      --bg-input: #141319;
+      --border-subtle: #2b2936;
+      --text-primary: #f4f3f7;
+      --text-muted: #9f9ca9;
+      --accent-purple: #6b28d9;
+      --accent-purple-hover: #7c3aed;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--bg-outer);
+      color: var(--text-primary);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    .login-card {
+      width: 100%;
+      max-width: 440px;
+      background-color: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 14px;
+      padding: 2.5rem 2.25rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .brand-badge {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background-color: var(--accent-purple);
+      color: #fff;
+    }
+
+    .form-label {
+      color: #d6d4de;
+      font-size: 0.9rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .custom-input,
+    .custom-input:focus {
+      background-color: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      border-radius: 8px;
+      padding: 0.72rem 0.95rem;
+      font-size: 0.95rem;
+      box-shadow: none;
+    }
+
+    .custom-input:focus {
+      border-color: var(--accent-purple-hover);
+    }
+
+    .password-group .custom-input {
+      border-right: none;
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0;
+      letter-spacing: 0.08em;
+    }
+
+    .password-toggle-btn {
+      background-color: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-left: none;
+      border-top-right-radius: 8px;
+      border-bottom-right-radius: 8px;
+      color: var(--text-muted);
+      padding: 0 0.85rem;
+    }
+
+    .password-toggle-btn:hover,
+    .password-toggle-btn:focus {
+      color: var(--text-primary);
+      background-color: var(--bg-input);
+      border-color: var(--border-subtle);
+      box-shadow: none;
+    }
+
+    .forgot-link {
+      color: #b5b2c0;
+      font-size: 0.875rem;
+      text-decoration: none;
+    }
+
+    .forgot-link:hover {
+      color: var(--text-primary);
+      text-decoration: underline;
+    }
+
+    .btn-login {
+      background-color: var(--accent-purple);
+      border: none;
+      color: #fff;
+      font-weight: 500;
+      padding: 0.72rem 1rem;
+      border-radius: 8px;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-login:hover,
+    .btn-login:focus {
+      background-color: var(--accent-purple-hover);
+      color: #fff;
+    }
+
+    .divider-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--text-muted);
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+    }
+
+    .divider-row::before,
+    .divider-row::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background-color: var(--border-subtle);
+    }
+
+    .btn-social {
+      background-color: #2c2a35;
+      border: 1px solid #383544;
+      color: var(--text-primary);
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 0.65rem 0.75rem;
+      border-radius: 8px;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-social:hover {
+      background-color: #353240;
+      border-color: #4a4659;
+      color: #fff;
+    }
+
+    .register-link {
+      color: var(--text-primary);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .register-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body class="d-flex align-items-center justify-content-center p-3">
+  <div class="login-card">
+    <!-- Logo -->
+    <div class="d-flex justify-content-center mb-3">
+      <div class="brand-badge d-flex align-items-center justify-content-center">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <line x1="12" y1="2" x2="12" y2="22" />
+          <line x1="2" y1="12" x2="22" y2="12" />
+          <line x1="4.9" y1="4.9" x2="19.1" y2="19.1" />
+          <line x1="19.1" y1="4.9" x2="4.9" y2="19.1" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- Heading -->
+    <div class="text-center mb-4">
+      <h1 class="h4 fw-semibold mb-1">Welcome back</h1>
+      <p class="small mb-0" style="color: var(--text-muted);">
+        Please enter your details to login.
+      </p>
+    </div>
+
+    <!-- Login Form -->
+    <!-- <form> -->
+      <div class="mb-3">
+        <label for="emailInput" class="form-label">Email</label>
+        <input
+          type="email"
+          class="form-control custom-input"
+          id="emailInput"
+          
+          placeholder="you@example.com"
+          
+        />
+      </div>
+
+      <div class="mb-2">
+        <label for="passwordInput" class="form-label">Password</label>
+        <div class="input-group password-group">
+          <input
+            type="password"
+            class="form-control custom-input"
+            id="passwordInput"
+            
+            placeholder="Enter password"
+            
+          />
+          <button
+            type="button"
+            class="btn password-toggle-btn"
+            id="togglePassword"
+            aria-label="Toggle password visibility"
+          >
+            <i class="bi bi-eye-slash" id="toggleIcon"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="mb-4">
+        <a href="./Sign.html" class="forgot-link">Forgot Password?</a>
+      </div>
+
+    <button class="btn btn-login w-100 mb-4" onclick="GetValues()">
+    Login
+</button>
+
+      <!-- Divider -->
+      <div class="divider-row mb-4">OR</div>
+
+      <!-- Social Buttons -->
+      <div class="row g-3 mb-4">
+        <div class="col-6">
+          <button type="button" class="btn btn-social w-100 d-flex align-items-center justify-content-center gap-2">
+            <svg width="17" height="17" viewBox="0 0 24 24">
+              <path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.7l3.1-3.1C17.3 1.8 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.4l3.7 2.8C6.2 7.2 8.8 5 12 5z"/>
+              <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6l3.7 2.9c2.2-2 3.7-5 3.7-8.9z"/>
+              <path fill="#FBBC05" d="M5.3 14.8c-.2-.7-.4-1.5-.4-2.3s.2-1.6.4-2.3L1.6 7.4C.6 9.4 0 11.6 0 14s.6 4.6 1.6 6.6l3.7-2.8z"/>
+              <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.2 0-5.8-2.1-6.7-5l-3.7 2.8C3.5 21.4 7.4 24 12 24z"/>
+            </svg>
+            <span>With Google</span>
+          </button>
+        </div>
+        <div class="col-6">
+          <button type="button" class="btn btn-social w-100 d-flex align-items-center justify-content-center gap-2">
+            <i class="bi bi-facebook text-primary fs-6"></i>
+            <span>With Facebook</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <p class="text-center small mb-0" style="color: var(--text-muted);">
+        Don't have an account?
+        <a href="#" class="register-link ms-1">Register now</a>
+      </p>
+    <!-- </form> -->
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById("togglePassword");
+    const passwordInput = document.getElementById("passwordInput");
+    const toggleIcon = document.getElementById("toggleIcon");
+    
+    toggleBtn.addEventListener("click", () => {
+      const isHidden = passwordInput.type === "password";
+      passwordInput.type = isHidden ? "text" : "password";
+      toggleIcon.className = isHidden ? "bi bi-eye" : "bi bi-eye-slash";
+    });
+  </script>
+    <script src="./login.js"></script>
+</body>
+</html>
